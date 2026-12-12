@@ -742,7 +742,8 @@
         } 
 
         ticketTable.innerHTML = "";
-
+        updateSummaries(querySnapshot);
+                
             // each ticket
             querySnapshot.forEach(function(ticketDoc) {
                 const ticket = ticketDoc.data();
